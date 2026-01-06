@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DMC Channel</title>
+
+<style>
+:root{
+    --purple:#6a1b9a;
+    --yellow:#fbc02d;
+    --pink:#e91e63;
+    --bg:#f7f7f7;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{ background:var(--bg); }
+
+/* HEADER */
+header{
+    background:var(--purple);
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-img{
+    width:50px;
+    height:50px;
+    border:2px dashed var(--yellow);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+}
+
+/* NAV */
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    transform:scale(1.2);
+    color:var(--yellow);
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(90deg,var(--purple),var(--pink));
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 30px;
+    background:var(--yellow);
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+section{ padding:60px; }
+
+.section-title{
+    color:var(--purple);
+    margin-bottom:30px;
+    font-size:26px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    text-align:center;
+    border:2px solid var(--purple);
+    transition:0.3s;
+}
+
+.card:hover{ transform:scale(1.05); }
+
+/* IMAGE PLACEHOLDER */
+.img-box{
+    height:170px;
+    border:2px dashed var(--pink);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:10px;
+    color:#999;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+th{
+    background:var(--purple);
+    color:white;
+}
+
+/* SOCIAL */
+.social{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.social div{
+    width:50px;
+    height:50px;
+    border:2px dashed var(--yellow);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* CONTACT */
+.contact{
+    background:var(--purple);
+    color:white;
+    text-align:center;
+}
+
+.contact input{
+    width:260px;
+    padding:10px;
+    margin:8px;
+}
+
+.contact button{
+    padding:10px 25px;
+    background:var(--yellow);
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="home">
+    <div class="logo">
+        <div class="logo-img">DMC LOGO</div>
+        <h2>DMC Channel</h2>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#presenters">Presenters</a></li>
+            <li><a href="#frequency">Frequency</a></li>
+            <li><a href="#episodes">Episodes</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>DMC Television Network</h1>
+    <p>Entertainment • Drama • Talk Shows</p>
+    <button>Watch Live</button>
+</div>
+
+<!-- PROGRAMS -->
+<section id="programs">
+    <h2 class="section-title">Programs</h2>
+    <div class="cards">
+        <div class="card"><div class="img-box">Image</div>Program</div>
+        <div class="card"><div class="img-box">Image</div>Program</div>
+        <div class="card"><div class="img-box">Image</div>Program</div>
+    </div>
+</section>
+
+<!-- DAILY SCHEDULE -->
+<section id="schedule">
+    <h2 class="section-title">Daily Broadcast Schedule</h2>
+    <table>
+        <tr><th>Time</th><th>Program</th><th>Type</th></tr>
+        <tr><td>8:00 PM</td><td>Talk Show</td><td>Live</td></tr>
+        <tr><td>9:30 PM</td><td>Series</td><td>Drama</td></tr>
+    </table>
+</section>
+
+<!-- PRESENTERS -->
+<section id="presenters">
+    <h2 class="section-title">DMC Presenters</h2>
+    <div class="cards">
+        <div class="card"><div class="img-box">Image</div>Presenter</div>
+        <div class="card"><div class="img-box">Image</div>Presenter</div>
+        <div class="card"><div class="img-box">Image</div>Presenter</div>
+    </div>
+</section>
+
+<!-- FREQUENCY -->
+<section id="frequency">
+    <h2 class="section-title">Channel Frequency</h2>
+    <table>
+        <tr><th>Satellite</th><th>Frequency</th><th>Polarization</th><th>Rate</th></tr>
+        <tr><td>Nilesat</td><td>12092</td><td>Vertical</td><td>27500</td></tr>
+    </table>
+</section>
+
+<!-- EPISODES -->
+<section id="episodes">
+    <h2 class="section-title">Latest Episodes</h2>
+    <div class="cards">
+        <div class="card"><div class="img-box">Image</div>Episode</div>
+        <div class="card"><div class="img-box">Image</div>Episode</div>
+        <div class="card"><div class="img-box">Image</div>Episode</div>
+    </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section>
+    <h2 class="section-title">Follow DMC</h2>
+    <div class="social">
+        <div>Icon</div>
+        <div>Icon</div>
+        <div>Icon</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Your Name"><br>
+    <input type="email" placeholder="Your Email"><br>
+    <button onclick="sendMsg()">Send</button>
+</section>
+
+<footer>© 2026 DMC Channel</footer>
+
+<script>
+function sendMsg(){
+    alert("Message sent successfully!");
+}
+</script>
+
+</body>
+</html>
